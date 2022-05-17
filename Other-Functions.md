@@ -1,10 +1,10 @@
-##Risk Functions
+## Risk Functions
 Currently supported Shock Type
 | Curve Type                    | Shock Type                      |
 |-------------------------------|--------------------------------|
 | Yield Curve, SpreadYieldCurve | zero, pillar, forward rate      |
 
-###Python Interface
+### Python Interface
 ****
 1. Function to calculate the delta of a 1mil notional of AUDSwap with 1bp shock
    (User can choose any curves and the function will return the delta for each of corresponding pillar)
@@ -52,7 +52,7 @@ df.plot(figsize=(10,10))
 
 
 
-###Info Functions
+### Info Functions
 1. Returns the input pillars info for a Curve
 ```python
 #Item Info
