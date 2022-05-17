@@ -1,6 +1,6 @@
 ##Other Functions
 
-###Risk Functions
+##Risk Functions
 Currently supported Shock Type
 | Curve Type                    | Shock Type                      |
 |-------------------------------|--------------------------------|
