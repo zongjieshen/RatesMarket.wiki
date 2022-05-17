@@ -12,7 +12,7 @@ Currently supported Rate Type
 | Credit Curve                  | SurvivalProbability, HazardRate|
 | Inflation Curve               | CPI, CPIRate                   |
 | Price Curve                   | Price                          |
-```
+```python
 import dateutil.relativedelta 
 date_list = [valueDate + dateutil.relativedelta.relativedelta(months=3*x) for x in range(100)] 
 #Zero rates
@@ -21,20 +21,20 @@ df.plot(figsize=(10,10))
 ```
 ![](2022-05-16-12-53-35.png)
 
-```
+```python
 #Foward Rates
 df = mkt.Charts(list(baseMarket.marketItems.values()), 'fwd', date_list)
 df.plot(figsize=(10,10))
 ```
 ![](2022-05-16-12-57-18.png)
-```
+```python
 #Swap Rates
 df = mkt.Charts(list(baseMarket.marketItems.values()), 'swaprate', date_list)
 df.plot(figsize=(10,10))
 ```
 ![](2022-05-16-13-01-08.png)
 ####Credit Curve
-```
+```python
 df = mkt.Charts(baseMarket['usdcreditswap'], 'survivalprob', date_list)
 df.plot(figsize=(10,10))
 ```
