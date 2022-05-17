@@ -52,7 +52,7 @@ df.plot(figsize=(10,10))
 
 
 
-### Info Functions
+## Info Functions
 1. Returns the input pillars info for a Curve
 ```python
 #Item Info
