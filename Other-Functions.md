@@ -40,8 +40,8 @@ audswapCurve.Dv01AtEachpillar('pillar')
 import dateutil.relativedelta 
 date_list = [valueDate + dateutil.relativedelta.relativedelta(months=3*x) for x in range(100)] 
 audSwap = baseMarket['audswap']
-zeroShockedCurve = audSwap.CreateShockedCurve('zero',shockAmount = 0.005, period = '3m', yearBasis = 'acton365f')
-pillarShockedCurve = audSwap.CreateShockedCurve('pillar',shockAmount = 0.005, period = '3m', yearBasis = 'acton365f')
+zeroShockedCurve = audSwap.CreateShockedCurve('zero',shockAmount = 0.005)
+pillarShockedCurve = audSwap.CreateShockedCurve('pillar',shockAmount = 0.005)
 fwdShockedCurve = audSwap.CreateShockedCurve('foward',shockAmount = 0.005, period = '3m', yearBasis = 'acton365f')
 df = mkt.Charts([audSwap,zeroShockedCurve,pillarShockedCurve,fwdShockedCurve], 'fwd', date_list,'3m')
 df.plot(figsize=(10,10))
