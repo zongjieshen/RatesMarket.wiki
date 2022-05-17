@@ -1,8 +1,8 @@
-##Chart Functions
+## Chart Functions
 
-###Python Interface
+### Python Interface
 ****
-####Yield Curve
+#### Yield Curve
 **Note:** The function works with one or multiple curves in a list
 
 Currently supported Rate Type
@@ -33,14 +33,14 @@ df = mkt.Charts(list(baseMarket.marketItems.values()), 'swaprate', date_list)
 df.plot(figsize=(10,10))
 ```
 ![](2022-05-16-13-01-08.png)
-####Credit Curve
+#### Credit Curve
 ```python
 df = mkt.Charts(baseMarket['usdcreditswap'], 'survivalprob', date_list)
 df.plot(figsize=(10,10))
 ```
 ![](2022-05-16-13-12-26.png)
 
-###Excel Interface
+### Excel Interface
 ****
 ```
 =ScheduleCreate(FromDate,ToDate,Tenor,Convention,Calendar)
